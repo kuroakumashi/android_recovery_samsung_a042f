@@ -1,0 +1,3 @@
+add_lunch_combo twrp_a042f-eng
+add_lunch_combo twrp_a042f-userdebug
+add_lunch_combo twrp_a042f-user
