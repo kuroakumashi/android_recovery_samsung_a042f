@@ -1,5 +1,5 @@
 PRODUCT_MAKEFILES := \
-	$(LOCAL_DIR)/twrp_a042f.mk
+	$(LOCAL_DIR)/device.mk
 
 COMMON_LUNCH_CHOICES := \
 	twrp_a042f-eng \
