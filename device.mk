@@ -1,4 +1,4 @@
-LOCAL_PATH := $(call my-dir)
+LOCAL_PATH := device/samsung/a042f
 
 # Include BoardConfig
 include $(LOCAL_PATH)/BoardConfig.mk
