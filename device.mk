@@ -11,7 +11,7 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/aosp_base.mk)
 $(call inherit-product, vendor/twrp/config/common.mk)
 
 # Device identifier
-PRODUCT_DEVICE := a04e
+PRODUCT_DEVICE := a042f
 PRODUCT_BRAND := samsung
 PRODUCT_MODEL := SM-A042F
 PRODUCT_MANUFACTURER := samsung
